@@ -1,14 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <Filter Include="ヘッダー ファイル">
-      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
-      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
-    </Filter>
-    <Filter Include="リソース ファイル">
-      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
-      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
-    </Filter>
     <Filter Include="Main">
       <UniqueIdentifier>{90ebd170-dcf7-40e6-97b0-2ad1811ea7fc}</UniqueIdentifier>
     </Filter>
@@ -18,6 +10,24 @@
     <Filter Include="Git">
       <UniqueIdentifier>{6e03c414-3dee-4d4d-9d99-65ecd01ab441}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Scene\00 - Base &amp; Manager">
+      <UniqueIdentifier>{f9debfce-4165-4519-8ee7-a0525f550f04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scene\10 - Title">
+      <UniqueIdentifier>{25e1f8c4-cd5b-4501-84bf-f6753a1ce8f5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scene\20 - MainMenu">
+      <UniqueIdentifier>{6ece3608-55e3-4bca-9e0c-08ddb660ec5b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scene\50 - Result">
+      <UniqueIdentifier>{f9229c88-84f8-468e-a29f-e73c87dcd051}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scene\30 - MusicSelect">
+      <UniqueIdentifier>{16b2f74e-cbb0-4ec0-b94a-86466367dcf0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scene\40 - MusicPlay">
+      <UniqueIdentifier>{720009a6-f66e-4615-abb3-e2c27cc88fc6}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Main.cpp">
@@ -26,13 +36,26 @@
     <ClCompile Include="GameLoop.cpp">
       <Filter>Main</Filter>
     </ClCompile>
+    <ClCompile Include="SceneManager.cpp">
+      <Filter>Scene\00 - Base &amp; Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="SceneMusicPlay.cpp">
+      <Filter>Scene\40 - MusicPlay</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="GameLoop.h">
       <Filter>Main</Filter>
     </ClInclude>
     <ClInclude Include="SceneBase.h">
-      <Filter>Scene</Filter>
+      <Filter>Scene\00 - Base &amp; Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="SceneManager.h">
+      <Filter>Scene\00 - Base &amp; Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="KeyAction.h" />
+    <ClInclude Include="SceneMusicPlay.h">
+      <Filter>Scene\40 - MusicPlay</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

@@ -1,10 +1,12 @@
 #include "GameLoop.h"
 #include "DxLib.h"
 #include <ctime>
+#include "SceneManager.h"
+#include "SceneMusicPlay.h"
 
 GameLoop::GameLoop()
 {
-
+	SM = std::make_unique<SceneManager>(std::make_unique<SceneMusicPlay>());
 }
 
 GameLoop::~GameLoop()
@@ -42,7 +44,7 @@ void GameLoop::Loop()
 		// =======================================
 		//  XVˆ—
 		// =======================================
-
+		SM->Update(1.0f);
 
 		// =======================================
 		//  ‰æ–Ê•`‰æˆ—
