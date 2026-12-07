@@ -12,6 +12,12 @@
     <Filter Include="Main">
       <UniqueIdentifier>{90ebd170-dcf7-40e6-97b0-2ad1811ea7fc}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Scene">
+      <UniqueIdentifier>{14575108-8f32-4047-94e6-4b4a31e93a6c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Git">
+      <UniqueIdentifier>{6e03c414-3dee-4d4d-9d99-65ecd01ab441}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Main.cpp">
@@ -25,5 +31,16 @@
     <ClInclude Include="GameLoop.h">
       <Filter>Main</Filter>
     </ClInclude>
+    <ClInclude Include="SceneBase.h">
+      <Filter>Scene</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".gitattributes">
+      <Filter>Git</Filter>
+    </None>
+    <None Include=".gitignore">
+      <Filter>Git</Filter>
+    </None>
   </ItemGroup>
 </Project>
