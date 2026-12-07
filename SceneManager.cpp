@@ -18,7 +18,7 @@ void SceneManager::Update(float deltaTime)
 {
 	gameTime += deltaTime;
 
-	currentScene->Input(this, &key);
 	currentScene->Update(this, deltaTime);
+	currentScene->Input(this, &key);
 	currentScene->Draw();
 }
